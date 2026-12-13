@@ -16,7 +16,7 @@ TRAFFIC_OPTIONS = ["Low", "Medium", "High", "Jam"]
 
 @st.cache_resource
 def load_model(path: str):
-    return joblib.load(balanced_rf_model.joblib)
+    return joblib.load(path)
 
 
 st.title("🛵 Food Delivery Late Prediction App")
