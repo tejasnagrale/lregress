@@ -26,7 +26,7 @@ st.markdown(
 )
 
 try:
-    model = load_model(balanced_rf_model.joblib)
+    model = load_model("balanced_rf_model.joblib")
 except Exception as exc:
     st.error(
         f"Could not load `{MODEL_PATH}`. Place `{MODEL_PATH}` in the same folder as `app.py`."
