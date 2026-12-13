@@ -16,7 +16,7 @@ TRAFFIC_OPTIONS = ["Low", "Medium", "High", "Jam"]
 
 @st.cache_resource
 def load_model(path: str):
-    return joblib.load('balanced_rf_model.joblib')
+    return joblib.load(balanced_rf_model.joblib)
 
 
 st.title("🛵 Food Delivery Late Prediction App")
@@ -26,7 +26,7 @@ st.markdown(
 )
 
 try:
-    model = load_model('balanced_rf_model.joblib')
+    model = load_model(balanced_rf_model.joblib)
 except Exception as exc:
     st.error(
         f"Could not load `{MODEL_PATH}`. Place `{MODEL_PATH}` in the same folder as `app.py`."
